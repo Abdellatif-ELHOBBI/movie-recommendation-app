@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@700;800;900&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "tertiary-container": "#fdc003",
+                  "on-surface-variant": "#dd9a99",
+                  "surface": "#240305",
+                  "on-tertiary-container": "#553e00",
+                  "tertiary-dim": "#ecb200",
+                  "surface-dim": "#240305",
+                  "on-secondary-container": "#f7f7ff",
+                  "secondary": "#6e9bff",
+                  "surface-tint": "#ff8f73",
+                  "on-error": "#490013",
+                  "error-container": "#a70138",
+                  "secondary-fixed": "#c0d1ff",
+                  "primary-fixed": "#ff7856",
+                  "primary": "#ff8f73",
+                  "error-dim": "#d73357",
+                  "secondary-dim": "#0f6df3",
+                  "on-primary-fixed": "#000000",
+                  "inverse-on-surface": "#7b4646",
+                  "tertiary-fixed": "#fdc003",
+                  "inverse-surface": "#fff8f7",
+                  "on-secondary": "#001d4e",
+                  "secondary-container": "#0058ca",
+                  "on-secondary-fixed": "#003076",
+                  "surface-variant": "#491216",
+                  "primary-dim": "#dc3300",
+                  "on-background": "#ffdedd",
+                  "background": "#240305",
+                  "inverse-primary": "#b52900",
+                  "outline": "#a16565",
+                  "surface-container-low": "#2c0508",
+                  "on-error-container": "#ffb2b9",
+                  "on-primary-fixed-variant": "#5a0f00",
+                  "on-primary": "#5e1000",
+                  "primary-fixed-dim": "#ff5c34",
+                  "tertiary": "#ffd16c",
+                  "on-tertiary-fixed": "#3d2b00",
+                  "tertiary-fixed-dim": "#ecb200",
+                  "surface-container-high": "#3f0e11",
+                  "on-tertiary-fixed-variant": "#604700",
+                  "primary-container": "#ff7856",
+                  "error": "#ff6e84",
+                  "surface-bright": "#52171b",
+                  "secondary-fixed-dim": "#acc3ff",
+                  "on-primary-container": "#490b00",
+                  "on-surface": "#ffdedd",
+                  "surface-container-highest": "#491216",
+                  "on-tertiary": "#604700",
+                  "surface-container": "#36090c",
+                  "outline-variant": "#6c393a",
+                  "on-secondary-fixed-variant": "#004baf",
+                  "surface-container-lowest": "#000000"
+          },
+          "borderRadius": {
+                  "DEFAULT": "0.25rem",
+                  "lg": "0.5rem",
+                  "xl": "0.75rem",
+                  "full": "9999px"
+          },
+          "fontFamily": {
+                  "headline": ["Epilogue"],
+                  "body": ["Manrope"],
+                  "label": ["Manrope"]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      background-color: #240305;
+      color: #ffdedd;
+      font-family: 'Manrope', sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .glass-card {
+      background: rgba(54, 9, 12, 0.6);
+      backdrop-filter: blur(20px);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen pb-24">
+<!-- Shared Component: TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#240305]/60 backdrop-blur-md shadow-[0_20px_40px_rgba(0,0,0,0.25)] flex justify-between items-center px-6 h-16">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#ff8f73] cursor-pointer" data-icon="menu">menu</span>
+<h1 class="font-['Epilogue'] tracking-tighter font-bold uppercase text-xl text-[#ff8f73] tracking-[-0.02em]">THE CURATOR</h1>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#ff8f73] cursor-pointer" data-icon="notifications">notifications</span>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-7xl mx-auto">
+<!-- User Profile Hero Section -->
+<section class="mb-12 relative">
+<div class="flex flex-col md:flex-row items-center md:items-end gap-8">
+<div class="relative group">
+<div class="absolute -inset-1 bg-gradient-to-tr from-primary to-secondary rounded-full blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
+<img alt="User Portrait" class="relative w-32 h-32 md:w-40 md:h-40 rounded-full object-cover border-4 border-surface" data-alt="Close-up portrait of a man with a thoughtful expression, soft cinematic side lighting, dark moody background matching a film studio vibe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNMFnir4KbnJpx6qOG7Eed6osLTuhPPJOD4R58eyC9ZJLrJ2RvXvpSsjkmvjzA-buyz1p6GdKrEnj9i9RVN0lWshtfHizHMCVSO6gfWlrAwd4r_y98Hj_cOfhN0z5J3IQNJkVozQ_p2aOpiBYMrpsZCnk_d9vH3ZDE1hlYbLuhv3Yie5LDnpXWO_iDJDqruypq9IVw6XD4xUU4zva4yzN2LR1C4XxKGgoiClpdSYabWXMU-Js0LJaVvn7_b2l8AkmCdidPZiJq_6p5"/>
+</div>
+<div class="flex-1 text-center md:text-left">
+<h2 class="font-headline text-4xl md:text-5xl font-black tracking-tight text-on-surface mb-2">Julian Vane</h2>
+<p class="font-body text-on-surface-variant text-lg mb-4">Film Preservationist &amp; Editorial Lead</p>
+<div class="flex flex-wrap justify-center md:justify-start gap-8">
+<div class="flex flex-col">
+<span class="font-headline text-2xl text-primary font-bold">142</span>
+<span class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant opacity-70">Movies Recommended</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline text-2xl text-primary font-bold">843</span>
+<span class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant opacity-70">Library Titles</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline text-2xl text-primary font-bold">12k</span>
+<span class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant opacity-70">Followers</span>
+</div>
+</div>
+</div>
+<div class="hidden lg:flex gap-3">
+<button class="bg-primary hover:bg-primary-container text-on-primary font-bold px-8 py-3 rounded-full transition-all duration-300 scale-95 active:scale-90">Edit Profile</button>
+<button class="bg-surface-container-highest hover:bg-surface-bright text-on-surface font-bold px-4 py-3 rounded-full transition-all duration-300">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Bento Grid Section -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 mb-16">
+<!-- Favorite Genres: Asymmetric Side Block -->
+<aside class="md:col-span-4 space-y-8">
+<div class="p-8 rounded-3xl glass-card border border-outline-variant/15">
+<h3 class="font-headline text-xl mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary" data-icon="auto_awesome">auto_awesome</span>
+            Favorite Genres
+          </h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-4 py-2 bg-secondary/10 text-secondary border border-secondary/20 rounded-lg text-sm font-bold">Neo-Noir</span>
+<span class="px-4 py-2 bg-secondary/10 text-secondary border border-secondary/20 rounded-lg text-sm font-bold">Cyberpunk</span>
+<span class="px-4 py-2 bg-secondary/10 text-secondary border border-secondary/20 rounded-lg text-sm font-bold">French New Wave</span>
+<span class="px-4 py-2 bg-secondary/10 text-secondary border border-secondary/20 rounded-lg text-sm font-bold">Surrealism</span>
+<span class="px-4 py-2 bg-secondary/10 text-secondary border border-secondary/20 rounded-lg text-sm font-bold">Cosmic Horror</span>
+</div>
+</div>
+<div class="p-8 rounded-3xl bg-surface-container-low border border-outline-variant/10">
+<h3 class="font-headline text-xl mb-6">Recent Ratings</h3>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<div class="w-12 h-16 rounded bg-surface-container-highest overflow-hidden">
+<img alt="Film Still" class="w-full h-full object-cover" data-alt="Cinematic still of a rainy neon city street at night, heavy atmosphere, blue and pink tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUrChJf0C3-Q2uuB9VXoPycTljHkZcECOK2KG8qkbnRGBcwxEbTNMa9vh3Si9UwFnZ5xJq5c6dNHmOwOM_LFQijgmjMRv0V0bWM9Tju3AKRjTgUCmh7Ten7O5yDiJPXNw77UE9sonIbLnM8NRejp63kpjgGmIXGoQR2l_djHIFoLyrhSg7bf9JPjALNxavo2qr5IonWIp4VnwZwaVMXqxzurEsVKDWruI6Sl6xGUrZh-zgx2MWFxoe0D93aUVQvfm0g1mmwRckNuzi"/>
+</div>
+<div class="flex-1">
+<h4 class="text-sm font-bold text-on-surface">Blade Runner 2049</h4>
+<div class="flex text-tertiary text-xs gap-0.5">
+<span class="material-symbols-outlined text-xs" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-16 rounded bg-surface-container-highest overflow-hidden">
+<img alt="Film Still" class="w-full h-full object-cover" data-alt="Black and white artistic movie still of a classic theater entrance with vintage marquee lights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDImspHlDA2FQiKFbMiCQsO6JCFsIaHaqnyuXppZFqZKrfyBxNNv6mJFTJbghzpgi0l9wJpKnAP3YSe01CxR-TrhF7bj-6x3baWcU2HSzKF7XxG75AxZJAbjWlF5TxDo1SBb8FqCWScW7dThyF6KnIsr_X2CJ2ZbBflWcNzu9LyuExNKmCHi27rWeHcqKI5yeqeHT_yZko4GaiwUE15o7XgwQNye00t7-1lElXbNBWvNDn8ydjOmg2XbiPYYFfxazZmv-tl-QhSmnf4"/>
+</div>
+<div class="flex-1">
+<h4 class="text-sm font-bold text-on-surface">The 400 Blows</h4>
+<div class="flex text-tertiary text-xs gap-0.5">
+<span class="material-symbols-outlined text-xs" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" data-icon="star_half" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Watchlist Grid -->
+<section class="md:col-span-8">
+<div class="flex justify-between items-baseline mb-8">
+<h3 class="font-headline text-3xl font-black">Watchlist</h3>
+<button class="text-primary text-sm font-bold flex items-center gap-1 hover:underline">View All <span class="material-symbols-outlined text-sm" data-icon="chevron_right">chevron_right</span></button>
+</div>
+<div class="grid grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Movie Card 1 -->
+<div class="group relative aspect-[2/3] rounded-2xl overflow-hidden bg-surface-container-highest">
+<img alt="Stalker Movie Still" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Dystopian landscape with overgrown vegetation and a mysterious decaying structure, foggy and atmospheric cinematic wide shot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuGE3RkCar327CLYxQIc_PsAJ9DLo_kZIgSBcBXWvkvk0AsHmxoPqsMSSYJuZRMCzAb2BUYfidsqweHYpOcB6XFEMNUHfPDCPbWJZYH90KsFsuFHJ1X84cazLpP75UhD1Aq3wnMJmYncZ3k-lMTZqpqGEjp83NUxuo62AO22RO1eB42M4_BfVa2AbsXuvcvIf-NbO6eJUOcu1jDaeRK6nC2PgebxjiaDbWbuxpWIonYnAzgtDsLHbhqR9bC9hsPpSlvn2GHZRB6i87"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-0 left-0 right-0 p-6">
+<span class="font-label text-[10px] text-tertiary font-bold tracking-widest uppercase mb-1 block">Tarkovsky</span>
+<h4 class="font-headline text-lg leading-tight mb-2">Stalker</h4>
+<div class="flex items-center gap-2">
+<span class="text-[10px] bg-white/10 backdrop-blur px-2 py-0.5 rounded text-white font-bold">1979</span>
+<span class="text-[10px] text-on-surface-variant font-medium">Science Fiction</span>
+</div>
+</div>
+</div>
+<!-- Movie Card 2 -->
+<div class="group relative aspect-[2/3] rounded-2xl overflow-hidden bg-surface-container-highest">
+<img alt="Portrait of a Lady on Fire Still" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Two women standing on a rugged beach at dusk, wearing 18th-century dresses, intense emotional gaze, painterly lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6CEZgNE0injhOznH5lppYAJmD0ndu7k51zfXs70bBivkQ7-dISgHQeenTrrBnTMdKsP6iQjvZSRP-KJxhFZtbOShXWi4gqH-l9REWsSCp_yPmzMiSMuhG3uehRBke8rzuGkbFCkXzjatFAHi_2_a9tWhtYdtzLVkJSfgPBhzndNd0VdgLakCbI8C4Py9eluhEKbIANWASxlOpQ2sRWhwwo3rFxS8XIlmvLiSjFwdA408J5nDsbJIkmnYkOsD9zatJx-mb3P3VOo32"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-0 left-0 right-0 p-6">
+<span class="font-label text-[10px] text-tertiary font-bold tracking-widest uppercase mb-1 block">Sciamma</span>
+<h4 class="font-headline text-lg leading-tight mb-2">Portrait of a Lady on Fire</h4>
+<div class="flex items-center gap-2">
+<span class="text-[10px] bg-white/10 backdrop-blur px-2 py-0.5 rounded text-white font-bold">2019</span>
+<span class="text-[10px] text-on-surface-variant font-medium">Romance</span>
+</div>
+</div>
+</div>
+<!-- Movie Card 3 -->
+<div class="group relative aspect-[2/3] rounded-2xl overflow-hidden bg-surface-container-highest">
+<img alt="In the Mood for Love Still" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Narrow alleyway in 1960s Hong Kong, warm incandescent lighting, a woman in a colorful cheongsam dress, saturated red and green tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQkLB37Lu4vAzOflP4zLXf21oGTF41JWxvRHU4jpkHGO-NBvlyEtFzx078nqo2RlMd6hIXiyoQJPP3q87w-bbwF-0Gg7iyydNMDoTjR6tu8tE-nO4xMU7OKoFAhc_7BP0iNHZ-gdlIhBOA4nOXQxFz-KSzQhS3vLbgR4ohRWlz6s8-poBWOHhCS0FZJvP8dIDs5_ui69_1N0-rgJnv51jjfF4sh4benltGDkGYaFQbUxeHR5TQEqLtcJe9IlWEPR6QOTSdoU7Slibw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-0 left-0 right-0 p-6">
+<span class="font-label text-[10px] text-tertiary font-bold tracking-widest uppercase mb-1 block">Wong Kar-wai</span>
+<h4 class="font-headline text-lg leading-tight mb-2">In the Mood for Love</h4>
+<div class="flex items-center gap-2">
+<span class="text-[10px] bg-white/10 backdrop-blur px-2 py-0.5 rounded text-white font-bold">2000</span>
+<span class="text-[10px] text-on-surface-variant font-medium">Drama</span>
+</div>
+</div>
+</div>
+<!-- Movie Card 4 -->
+<div class="group relative aspect-[2/3] rounded-2xl overflow-hidden bg-surface-container-highest">
+<img alt="Metropolis Still" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Art deco futuristic city skyline with massive geometric buildings and elevated steam-powered trains, high contrast expressionist style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3l7LCpCQ0evzcEABvuKXDHr5XK1vStoZ2QMIPlhhGDme1rqUVMKSn3IZUQWwpQqBerUHgYtireQr9-W6v2TLqifujJJNFjx_C_-1_sCziMwArUp2mC96bdYOCu0Nfi68JXLAuppuVyyHxj-lb-f750TJbnVZJgCY6s0dfDyTh-YHdNhyMgMpg0zkHo-TS4aJtW7S7hwA7ZQOfdy6o5tQFigWfym5IKkzUYJcuym2pvtvO1tQlGbbdffRyIizJATX-jEjTFsSvsa09"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-0 left-0 right-0 p-6">
+<span class="font-label text-[10px] text-tertiary font-bold tracking-widest uppercase mb-1 block">Fritz Lang</span>
+<h4 class="font-headline text-lg leading-tight mb-2">Metropolis</h4>
+<div class="flex items-center gap-2">
+<span class="text-[10px] bg-white/10 backdrop-blur px-2 py-0.5 rounded text-white font-bold">1927</span>
+<span class="text-[10px] text-on-surface-variant font-medium">Expressionist</span>
+</div>
+</div>
+</div>
+<!-- Movie Card 5 -->
+<div class="group relative aspect-[2/3] rounded-2xl overflow-hidden bg-surface-container-highest">
+<img alt="Mulholland Drive Still" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Night view of winding road in Hollywood Hills, car headlights casting long shadows, surreal blue moonlight atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDg79KLyCumBBJMjT8TAwt-ciOplEYa9t5oe8SK4QErGdusxJj0xZhaEgxWMY4-awgS9ci-fxnJUzbWY9ndp_dnMZkgb5FHuGRt3vjexZKJ2jOd2ijbfmT55kXB7B6eZ4bG06OSoO5RiS3HM56c5rT3Gg_a7IzirBOpEJ6vJMDbGCMJceL_phQBc_wrYLZtBfTKEzTFpO-HhXuIpZUHPVO0JNVAAdLqEvTGibq745__eJt1jpDpGGbSxtsdXZvr2kNqdjOCjktnNaTk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-0 left-0 right-0 p-6">
+<span class="font-label text-[10px] text-tertiary font-bold tracking-widest uppercase mb-1 block">David Lynch</span>
+<h4 class="font-headline text-lg leading-tight mb-2">Mulholland Drive</h4>
+<div class="flex items-center gap-2">
+<span class="text-[10px] bg-white/10 backdrop-blur px-2 py-0.5 rounded text-white font-bold">2001</span>
+<span class="text-[10px] text-on-surface-variant font-medium">Neo-Noir</span>
+</div>
+</div>
+</div>
+<!-- Add New Item Dummy Card -->
+<div class="group border-2 border-dashed border-outline-variant/20 rounded-2xl flex flex-col items-center justify-center gap-4 hover:border-primary/50 transition-colors cursor-pointer">
+<div class="w-16 h-16 rounded-full bg-surface-container-highest flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl" data-icon="add">add</span>
+</div>
+<span class="font-headline text-sm font-bold opacity-40 group-hover:opacity-100">Add to Watchlist</span>
+</div>
+</div>
+</section>
+</div>
+<!-- Curator's Note: Specialty Block -->
+<section class="max-w-4xl mx-auto mb-20">
+<div class="relative bg-surface-container-low p-10 rounded-3xl overflow-hidden">
+<div class="absolute left-0 top-0 bottom-0 w-2 bg-tertiary"></div>
+<h4 class="font-headline text-2xl mb-4 text-on-surface">Curator's Philosophy</h4>
+<p class="font-body text-on-surface-variant text-lg leading-relaxed italic opacity-80">
+          "Cinema is not a reflection of reality, but a reality of that reflection. My curation focuses on works that challenge the visual language of their era, favoring textural depth over narrative clarity. Every title in this library has been selected for its ability to haunt the viewer long after the credits roll."
+        </p>
+<div class="mt-8 flex items-center gap-4">
+<div class="h-[1px] flex-1 bg-outline-variant/20"></div>
+<span class="font-headline font-bold text-primary tracking-widest uppercase text-xs">Director's Cut Membership</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Shared Component: BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-4 pt-2 bg-[#240305]/60 backdrop-blur-md z-50">
+<a class="flex flex-col items-center justify-center text-[#ffdedd]/50 hover:bg-[#ff8f73]/5 px-4 py-1 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-['Manrope'] text-[10px] font-medium tracking-wide uppercase mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#ffdedd]/50 hover:bg-[#ff8f73]/5 px-4 py-1 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="font-['Manrope'] text-[10px] font-medium tracking-wide uppercase mt-1">Search</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#ffdedd]/50 hover:bg-[#ff8f73]/5 px-4 py-1 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" data-icon="auto_awesome_motion">auto_awesome_motion</span>
+<span class="font-['Manrope'] text-[10px] font-medium tracking-wide uppercase mt-1">Watchlist</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#ff8f73] bg-[#ff8f73]/10 rounded-xl px-4 py-1 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" data-icon="person" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-['Manrope'] text-[10px] font-medium tracking-wide uppercase mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

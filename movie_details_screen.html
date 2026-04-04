@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@700;800;900&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-container": "#fdc003",
+                    "on-surface-variant": "#dd9a99",
+                    "surface": "#240305",
+                    "on-tertiary-container": "#553e00",
+                    "tertiary-dim": "#ecb200",
+                    "surface-dim": "#240305",
+                    "on-secondary-container": "#f7f7ff",
+                    "secondary": "#6e9bff",
+                    "surface-tint": "#ff8f73",
+                    "on-error": "#490013",
+                    "error-container": "#a70138",
+                    "secondary-fixed": "#c0d1ff",
+                    "primary-fixed": "#ff7856",
+                    "primary": "#ff8f73",
+                    "error-dim": "#d73357",
+                    "secondary-dim": "#0f6df3",
+                    "on-primary-fixed": "#000000",
+                    "inverse-on-surface": "#7b4646",
+                    "tertiary-fixed": "#fdc003",
+                    "inverse-surface": "#fff8f7",
+                    "on-secondary": "#001d4e",
+                    "secondary-container": "#0058ca",
+                    "on-secondary-fixed": "#003076",
+                    "surface-variant": "#491216",
+                    "primary-dim": "#dc3300",
+                    "on-background": "#ffdedd",
+                    "background": "#240305",
+                    "inverse-primary": "#b52900",
+                    "outline": "#a16565",
+                    "surface-container-low": "#2c0508",
+                    "on-error-container": "#ffb2b9",
+                    "on-primary-fixed-variant": "#5a0f00",
+                    "on-primary": "#5e1000",
+                    "primary-fixed-dim": "#ff5c34",
+                    "tertiary": "#ffd16c",
+                    "on-tertiary-fixed": "#3d2b00",
+                    "tertiary-fixed-dim": "#ecb200",
+                    "surface-container-high": "#3f0e11",
+                    "on-tertiary-fixed-variant": "#604700",
+                    "primary-container": "#ff7856",
+                    "error": "#ff6e84",
+                    "surface-bright": "#52171b",
+                    "secondary-fixed-dim": "#acc3ff",
+                    "on-primary-container": "#490b00",
+                    "on-surface": "#ffdedd",
+                    "surface-container-highest": "#491216",
+                    "on-tertiary": "#604700",
+                    "surface-container": "#36090c",
+                    "outline-variant": "#6c393a",
+                    "on-secondary-fixed-variant": "#004baf",
+                    "surface-container-lowest": "#000000"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": [
+                            "Epilogue"
+                    ],
+                    "body": [
+                            "Manrope"
+                    ],
+                    "label": [
+                            "Manrope"
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary/30">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#240305]/60 backdrop-blur-md shadow-[0_20px_40px_rgba(0,0,0,0.25)] flex justify-between items-center px-6 h-16">
+<div class="flex items-center gap-4">
+<button class="text-[#ff8f73] active:duration-100 scale-95 transition-transform">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-['Epilogue'] tracking-tighter font-black text-xl text-[#ff8f73] uppercase tracking-[-0.02em]">THE CURATOR</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-[#ffdedd]/70 hover:text-[#ff8f73] transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</nav>
+<main class="pb-24">
+<!-- Hero Trailer Section -->
+<section class="relative w-full aspect-[16/10] md:aspect-[21/9] overflow-hidden">
+<img class="w-full h-full object-cover brightness-75" data-alt="Cinematic wide shot of a futuristic neon-lit city at night with deep shadows and moody atmosphere, film grain texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGusO5-W36HaUdQPBMizFVutaFZyiVtP9TtVfJnxcIhWKIimmFEXBfp1iPpSFN3HaeceSPzTp6weNKphUoY12mBERFRwYlpFEJZVyp6juTZPLTvNM5Z9e56wIEUVV52f6Ivx3gZgAPWnGMuUA-Ta3tRcKWBfTSL9IUFtJ2DA1xVeGVV03SZLrbf5DFX2kW8skmueGEAAELBlYi2wkJXdDe33ndP_ItdTjzg3WEZOSs_BGozHpGhs75U3tRV7CK_t8g3gAjDUAi3Zp9"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<button class="group flex items-center justify-center bg-primary/20 backdrop-blur-xl p-8 rounded-full border border-primary/30 hover:bg-primary/40 transition-all duration-300">
+<span class="material-symbols-outlined text-primary text-5xl transition-transform group-hover:scale-110" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+<div class="absolute bottom-8 left-8 right-8">
+<span class="inline-block px-3 py-1 mb-4 rounded-md bg-secondary text-on-secondary font-label text-[10px] font-bold tracking-widest uppercase">Now Curated</span>
+</div>
+</section>
+<!-- Movie Header & Primary Actions -->
+<section class="px-6 -mt-12 relative z-10">
+<div class="flex flex-col md:flex-row md:items-end md:justify-between gap-8">
+<div class="flex-1 space-y-2">
+<h2 class="font-headline text-4xl md:text-6xl font-black text-on-surface tracking-tighter leading-none">THE ARCHITECT'S<br/>LEGACY</h2>
+<div class="flex items-center gap-4 text-secondary font-label text-sm font-semibold">
+<span>2024</span>
+<span class="w-1.5 h-1.5 rounded-full bg-outline-variant/30"></span>
+<span>2h 14m</span>
+<span class="w-1.5 h-1.5 rounded-full bg-outline-variant/30"></span>
+<div class="flex items-center gap-1 text-tertiary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span>8.9</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="flex items-center justify-center gap-2 px-8 py-4 bg-gradient-to-r from-primary to-primary-container text-on-primary-container font-headline font-bold rounded-full shadow-[0_8px_20px_rgba(255,143,115,0.3)] hover:brightness-110 transition-all">
+<span class="material-symbols-outlined">bookmark_add</span>
+                        ADD TO WATCHLIST
+                    </button>
+</div>
+</div>
+</section>
+<!-- Synopsis & Editorial Note -->
+<section class="mt-12 px-6 grid grid-cols-1 lg:grid-cols-12 gap-12">
+<div class="lg:col-span-8 space-y-6">
+<h3 class="font-headline text-xl text-on-surface/90 uppercase tracking-widest">Synopsis</h3>
+<p class="text-on-surface/70 leading-relaxed text-lg max-w-3xl">
+                    In a world where memories are constructed as physical spaces, a master architect is tasked with designing the ultimate cathedral of human thought. As the lines between his creations and his reality blur, he must navigate the labyrinth of his own past to save the future of collective consciousness.
+                </p>
+</div>
+<aside class="lg:col-span-4">
+<div class="bg-surface-container-low p-6 border-l-4 border-tertiary">
+<span class="block font-headline text-xs text-tertiary uppercase tracking-widest mb-3">Curator's Note</span>
+<p class="font-body text-sm text-on-surface/80 italic leading-relaxed">
+                        "A visual masterpiece that redefines our perception of space. This isn't just cinema; it's a sensory exploration of memory itself."
+                    </p>
+</div>
+</aside>
+</section>
+<!-- Cast & Crew -->
+<section class="mt-20">
+<div class="px-6 mb-8 flex justify-between items-end">
+<h3 class="font-headline text-xl text-on-surface/90 uppercase tracking-widest">Cast &amp; Crew</h3>
+<span class="text-secondary font-label text-xs font-bold uppercase tracking-widest cursor-pointer hover:underline">View All</span>
+</div>
+<div class="flex overflow-x-auto gap-6 px-6 hide-scrollbar">
+<!-- Actor 1 -->
+<div class="flex-shrink-0 w-32 group cursor-pointer">
+<div class="aspect-[3/4] rounded-xl overflow-hidden mb-3 bg-surface-container-highest">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Professional studio portrait of a male actor with dramatic lighting and dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCj9FKGg0jB2wceYL62AbsGCAPl6qrgnNy5S2KKx7wsS8SSKRIvt8RDAV-MUsu7bqSqSKWW2dCoC-Tasm3aHtgkN31D7et4z5tRIygA9Vb1GbNXcshpenN_PoO5G293PPzyvm_Jd271ThQkwQhrUtqo0eZnLz9Vw5Ay7W92dAHAXiICwFYBebL-eAXSg_9IpdsmC6kzn61i0o0uGogq8kMf3Q-qMU6cj4iWYZANScOlAMzsgZVSKqzF_mV-lZtFJijXrXCSyALM1vHp"/>
+</div>
+<p class="font-headline text-xs text-on-surface font-bold leading-tight">Julian Thorne</p>
+<p class="font-label text-[10px] text-on-surface-variant uppercase mt-1">Lead Actor</p>
+</div>
+<!-- Actor 2 -->
+<div class="flex-shrink-0 w-32 group cursor-pointer">
+<div class="aspect-[3/4] rounded-xl overflow-hidden mb-3 bg-surface-container-highest">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Close-up portrait of a female actress with intense expression, soft ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAwvS5R9PCxwwOzwwU74zgsUTfLUVuweWxTPvmYrX_Wu-OEV9EB9qD4KbTCdMdOaYqbfYtTmhCrCwNZZ6daruFBw18ANc8mzwREYLTDIINcLm6z_FKYyY-WdAAog56NYPnOtK1AFHbdhRvKuXeERtusXlwciytMiiRb4KiBEPSStoA4YfSuCPClnW81vqzRsNVzlp0xMXgKOumRWDB_XkViYwup7TiEU-elj6mkaXYc85AJcClS_5GguMEj8UBgUGH_70WiUTWJsEm"/>
+</div>
+<p class="font-headline text-xs text-on-surface font-bold leading-tight">Elena Vance</p>
+<p class="font-label text-[10px] text-on-surface-variant uppercase mt-1">Lead Actress</p>
+</div>
+<!-- Actor 3 -->
+<div class="flex-shrink-0 w-32 group cursor-pointer">
+<div class="aspect-[3/4] rounded-xl overflow-hidden mb-3 bg-surface-container-highest">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Modern headshot of a mature actor in a dark suit against a charcoal background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKiOcLZjsIWUU_r7c9Nsw4tEip48CWLrRdbZIaq9CP63Ft9zjOjp_CxLXPB2eTlzeqWi6g0K5cBYmpjKVEqNRF5MAmM7gXuKBw8dH1NPo-0OX56lU5GorpvX11F7aVbMv6cXajWsZGS_ljYAftfxir1EhCvwPGBRP7jZO_AtpWG3uYJNMFNItUQTmSC04Kj9mJOoWiEt2c8iEDIome8DPC2aR9raEs_KxWQgRrt-LiIkuVo_z_2GYwSCn5hoNC-zkZeMRP2dve3L_w"/>
+</div>
+<p class="font-headline text-xs text-on-surface font-bold leading-tight">Marcus Sterling</p>
+<p class="font-label text-[10px] text-on-surface-variant uppercase mt-1">Supporting</p>
+</div>
+<!-- Actor 4 -->
+<div class="flex-shrink-0 w-32 group cursor-pointer">
+<div class="aspect-[3/4] rounded-xl overflow-hidden mb-3 bg-surface-container-highest">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Black and white portrait of a young male actor, cinematic moody lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2ZU4OAs9gtmVpzza3-bhVLblT0vcr_74w9SP62ONbY1LeEUJP-IBmCD6qCfYiK2DZ_e5trn3zueYXfpnhNVkY39WH6EmPd_foMnZwRtRGip-EfHpOAjONabcmwydQEfeFXJGHVxRAksPyY2uiHfufh0HSFQp1I5qdFEq5-yjYTxoo3fBf3AFhUvw5Plu4Nl6N2n1qNmsLFjjLbGqxAX3vuhhr1GyPG8tI5Wzk3uzdPRgbu38KRdNw1d1dtYXFshbxFGwj3aRYn7ch"/>
+</div>
+<p class="font-headline text-xs text-on-surface font-bold leading-tight">Arthur Reed</p>
+<p class="font-label text-[10px] text-on-surface-variant uppercase mt-1">Director</p>
+</div>
+<!-- Actor 5 -->
+<div class="flex-shrink-0 w-32 group cursor-pointer">
+<div class="aspect-[3/4] rounded-xl overflow-hidden mb-3 bg-surface-container-highest">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Portrait of a female cinematographer on a film set, warm background highlights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2Ac_lChXz3LoN11njCU5puSLXa3EnY00r_2_0R3XqDwi7PyHcguB5VpXRPh-mgEDKiUHTCQKEUA5udp7luoxM-enHQqVDAIW8IVS90c6wFX0R7mwS_g8v44VziZQxZ0GLAge8ibmiGwDHE_KPNMZbqK-kNPDcdGNNdCFCFyxYrWTVbo5fxgRkteIjpMtsO6yZr6s4HR2iUALAalVaYJDaB0bo9dSCHwtTwpsNDgCq_r1vEFh1pECKjrlMjqRMwTtMWbufX85x3JgM"/>
+</div>
+<p class="font-headline text-xs text-on-surface font-bold leading-tight">Sarah Chen</p>
+<p class="font-label text-[10px] text-on-surface-variant uppercase mt-1">Visuals</p>
+</div>
+</div>
+</section>
+<!-- Where to Watch -->
+<section class="mt-20 px-6">
+<h3 class="font-headline text-xl text-on-surface/90 uppercase tracking-widest mb-8">Where to Watch</h3>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+<div class="bg-surface-container flex items-center gap-4 p-4 rounded-xl border border-outline-variant/10 hover:bg-surface-container-high transition-colors">
+<div class="w-10 h-10 rounded-lg bg-[#E50914]/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-[#E50914]">video_library</span>
+</div>
+<div>
+<p class="font-headline text-xs font-bold leading-none">Netstream</p>
+<p class="font-label text-[10px] text-tertiary mt-1">Subscription</p>
+</div>
+</div>
+<div class="bg-surface-container flex items-center gap-4 p-4 rounded-xl border border-outline-variant/10 hover:bg-surface-container-high transition-colors">
+<div class="w-10 h-10 rounded-lg bg-[#00A8E1]/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-[#00A8E1]">play_circle</span>
+</div>
+<div>
+<p class="font-headline text-xs font-bold leading-none">Prime Vision</p>
+<p class="font-label text-[10px] text-tertiary mt-1">Rent/Buy</p>
+</div>
+</div>
+<div class="bg-surface-container flex items-center gap-4 p-4 rounded-xl border border-outline-variant/10 hover:bg-surface-container-high transition-colors">
+<div class="w-10 h-10 rounded-lg bg-on-surface/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface">ios</span>
+</div>
+<div>
+<p class="font-headline text-xs font-bold leading-none">Cinema TV</p>
+<p class="font-label text-[10px] text-tertiary mt-1">Subscription</p>
+</div>
+</div>
+<div class="bg-surface-container flex items-center gap-4 p-4 rounded-xl border border-outline-variant/10 hover:bg-surface-container-high transition-colors">
+<div class="w-10 h-10 rounded-lg bg-secondary/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary">hd</span>
+</div>
+<div>
+<p class="font-headline text-xs font-bold leading-none">Ultra HD</p>
+<p class="font-label text-[10px] text-tertiary mt-1">Buy</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-4 pt-2 bg-[#240305]/60 backdrop-blur-md z-50">
+<div class="flex flex-col items-center justify-center text-[#ffdedd]/50 hover:bg-[#ff8f73]/5 px-4 py-1 transition-all duration-300 ease-out">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Manrope'] text-[10px] font-medium tracking-wide uppercase">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#ffdedd]/50 hover:bg-[#ff8f73]/5 px-4 py-1 transition-all duration-300 ease-out">
+<span class="material-symbols-outlined">search</span>
+<span class="font-['Manrope'] text-[10px] font-medium tracking-wide uppercase">Search</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#ff8f73] bg-[#ff8f73]/10 rounded-xl px-4 py-1 transition-all duration-300 ease-out">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">auto_awesome_motion</span>
+<span class="font-['Manrope'] text-[10px] font-medium tracking-wide uppercase">Watchlist</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#ffdedd]/50 hover:bg-[#ff8f73]/5 px-4 py-1 transition-all duration-300 ease-out">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Manrope'] text-[10px] font-medium tracking-wide uppercase">Profile</span>
+</div>
+</nav>
+</body></html>

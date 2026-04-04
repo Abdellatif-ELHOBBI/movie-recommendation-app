@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Search - THE CURATOR</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;900&amp;family=Manrope:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-container": "#fdc003",
+                    "on-surface-variant": "#dd9a99",
+                    "surface": "#240305",
+                    "on-tertiary-container": "#553e00",
+                    "tertiary-dim": "#ecb200",
+                    "surface-dim": "#240305",
+                    "on-secondary-container": "#f7f7ff",
+                    "secondary": "#6e9bff",
+                    "surface-tint": "#ff8f73",
+                    "on-error": "#490013",
+                    "error-container": "#a70138",
+                    "secondary-fixed": "#c0d1ff",
+                    "primary-fixed": "#ff7856",
+                    "primary": "#ff8f73",
+                    "error-dim": "#d73357",
+                    "secondary-dim": "#0f6df3",
+                    "on-primary-fixed": "#000000",
+                    "inverse-on-surface": "#7b4646",
+                    "tertiary-fixed": "#fdc003",
+                    "inverse-surface": "#fff8f7",
+                    "on-secondary": "#001d4e",
+                    "secondary-container": "#0058ca",
+                    "on-secondary-fixed": "#003076",
+                    "surface-variant": "#491216",
+                    "primary-dim": "#dc3300",
+                    "on-background": "#ffdedd",
+                    "background": "#240305",
+                    "inverse-primary": "#b52900",
+                    "outline": "#a16565",
+                    "surface-container-low": "#2c0508",
+                    "on-error-container": "#ffb2b9",
+                    "on-primary-fixed-variant": "#5a0f00",
+                    "on-primary": "#5e1000",
+                    "primary-fixed-dim": "#ff5c34",
+                    "tertiary": "#ffd16c",
+                    "on-tertiary-fixed": "#3d2b00",
+                    "tertiary-fixed-dim": "#ecb200",
+                    "surface-container-high": "#3f0e11",
+                    "on-tertiary-fixed-variant": "#604700",
+                    "primary-container": "#ff7856",
+                    "error": "#ff6e84",
+                    "surface-bright": "#52171b",
+                    "secondary-fixed-dim": "#acc3ff",
+                    "on-primary-container": "#490b00",
+                    "on-surface": "#ffdedd",
+                    "surface-container-highest": "#491216",
+                    "on-tertiary": "#604700",
+                    "surface-container": "#36090c",
+                    "outline-variant": "#6c393a",
+                    "on-secondary-fixed-variant": "#004baf",
+                    "surface-container-lowest": "#000000"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Epilogue"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary selection:text-on-primary">
+<!-- TopAppBar -->
+<header class="bg-[#240305]/60 backdrop-blur-md fixed top-0 w-full z-50 shadow-[0_20px_40px_rgba(0,0,0,0.25)]">
+<div class="flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#ff8f73] cursor-pointer scale-95 active:duration-100">menu</span>
+<h1 class="font-['Epilogue'] tracking-tighter font-black uppercase text-xl text-[#ff8f73] tracking-[-0.02em]">THE CURATOR</h1>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#ff8f73] cursor-pointer scale-95 active:duration-100">notifications</span>
+</div>
+</div>
+</header>
+<main class="pt-20 pb-24 px-6 max-w-5xl mx-auto">
+<!-- Search Section -->
+<section class="mb-8">
+<div class="relative group">
+<div class="absolute inset-y-0 left-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-on-surface-variant">search</span>
+</div>
+<input class="w-full bg-surface-container-highest border-none rounded-xl py-4 pl-12 pr-4 text-on-surface placeholder:text-on-surface-variant focus:ring-2 focus:ring-surface-tint focus:bg-surface-bright transition-all duration-300" placeholder="Search for a film or curator..." type="text"/>
+<!-- Real-time Suggestions Dropdown -->
+<div class="absolute top-full left-0 w-full mt-2 bg-surface-container shadow-2xl rounded-xl overflow-hidden z-40">
+<div class="p-2">
+<div class="flex items-center gap-4 p-3 hover:bg-surface-container-highest rounded-lg transition-colors cursor-pointer group/item">
+<div class="w-10 h-10 rounded-md overflow-hidden bg-surface-container-low flex-shrink-0">
+<img alt="" class="w-full h-full object-cover" data-alt="Close up of a neon-lit cyberpunk city street at night with rain reflecting on pavement" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpImW2zVR3jzEk1mA5m-Ftbhkj8avpiPd-zIDY4V7myGdSZ2e_Y2fYsZNzX_FW36AoSECIt_N-5zUEZzFSCZevPz1zKATCee0AVSDAzajSKr55oqXVsA6nHkp1eEWMhA4LKrW7zwuMxWYiVeRM1nVgWYeqxJJXVKJzkEfCviFF43rN07PJgeJxYRNPfnvVAyh8oxYrzXImdVwwVnKpGx5scwDDSf0OGDkntaYLSUqq1A5pgP7MDjJFQj4UkCwyNPksmFbZ4GoRU3hA"/>
+</div>
+<div class="flex-grow">
+<p class="text-sm font-bold font-headline">Neon Dreams (2024)</p>
+<p class="text-xs text-on-surface-variant">Sci-Fi Thriller</p>
+</div>
+<span class="material-symbols-outlined text-xs text-on-surface-variant opacity-0 group-hover/item:opacity-100">arrow_forward_ios</span>
+</div>
+<div class="flex items-center gap-4 p-3 hover:bg-surface-container-highest rounded-lg transition-colors cursor-pointer group/item">
+<div class="w-10 h-10 rounded-md overflow-hidden bg-surface-container-low flex-shrink-0">
+<img alt="" class="w-full h-full object-cover" data-alt="Dramatic mountain landscape in black and white with a solitary cabin under heavy clouds" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCU0s2H177ssMKzhwV5RIztXpDQzhkw_GirVpgd7QaUd-jwuNwBCXq9rJMZHt5SBjGbpC-3_PUTC2-vyPvnBRq6apN50_FIaJGR3PylOnv5y_jvYiIRlGUjErlhea6fRWvaGw0PdrKKPbwqUfCi7t2KqftGJCLC_VAlEaPYtLDYKefkkunu36aM2oo3H2MH9TO7bY1t8UpnB3fI9R11rzk-WnowBqIMu63f9anqDI9dfU0YAd3YFwIfZdJUHI_4JffwV1A5s6eOXFgk"/>
+</div>
+<div class="flex-grow">
+<p class="text-sm font-bold font-headline">The Silent Peak</p>
+<p class="text-xs text-on-surface-variant">Documentary</p>
+</div>
+<span class="material-symbols-outlined text-xs text-on-surface-variant opacity-0 group-hover/item:opacity-100">arrow_forward_ios</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Filters Horizontal Scroll -->
+<section class="mb-12 overflow-x-auto hide-scrollbar -mx-6 px-6">
+<div class="flex gap-3 whitespace-nowrap">
+<button class="px-5 py-2 rounded-lg bg-secondary text-on-secondary-container text-sm font-medium transition-all">All Genres</button>
+<button class="px-5 py-2 rounded-lg bg-secondary-container text-on-secondary-container text-sm font-medium hover:bg-secondary transition-all">Action</button>
+<button class="px-5 py-2 rounded-lg bg-secondary-container text-on-secondary-container text-sm font-medium hover:bg-secondary transition-all">Drama</button>
+<button class="px-5 py-2 rounded-lg bg-secondary-container text-on-secondary-container text-sm font-medium hover:bg-secondary transition-all">Sci-Fi</button>
+<button class="px-5 py-2 rounded-lg bg-secondary-container text-on-secondary-container text-sm font-medium hover:bg-secondary transition-all">Award-winning</button>
+<button class="px-5 py-2 rounded-lg bg-secondary-container text-on-secondary-container text-sm font-medium hover:bg-secondary transition-all">Animation</button>
+<button class="px-5 py-2 rounded-lg bg-secondary-container text-on-secondary-container text-sm font-medium hover:bg-secondary transition-all">Horror</button>
+</div>
+</section>
+<!-- Search Results List -->
+<section class="space-y-8">
+<h2 class="font-headline text-2xl font-bold tracking-tight mb-6">Top Matches</h2>
+<!-- Result Item 1 -->
+<div class="flex flex-col md:flex-row gap-6 p-4 rounded-2xl bg-surface-container-low hover:bg-surface-container transition-all group">
+<div class="w-full md:w-32 aspect-[2/3] rounded-xl overflow-hidden shadow-xl flex-shrink-0">
+<img alt="" class="w-full h-full object-cover" data-alt="A portrait of a mysterious woman wearing a vintage red dress standing in a lush dark forest" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjr9w7eYC3WTOfJ-R_tHlG0P7p8M89AE90R3c0R_EOw6ck__Zgm2Nty02qv5XSE6naPx05K8KGl4epI0ghcuiWGpuVyG-CsMJnZmRPkXAaw1UyZld3i9_WBKZ-LzkZMZZxI0sAYNfOhqz9jGmNJJzqybu10vg8_-cHK9KMuXTd8_saiJLDEtiRSURhRfZMqM9MmhiEsKL4CRxtnilkFyMTxUKieId78VRJ0vl2D00wIIEQyBdqyOYN2MbkT8QnduSZ2h4M_ZzcX8Wo"/>
+</div>
+<div class="flex flex-col flex-grow justify-between py-1">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-xl font-headline font-bold text-on-surface mb-1">Crimson Echoes</h3>
+<span class="bg-tertiary text-on-tertiary px-2 py-0.5 rounded text-[10px] font-black uppercase tracking-widest">9.2</span>
+</div>
+<p class="text-secondary text-sm font-medium mb-3">2023 • Mystery, Drama</p>
+<p class="text-on-surface-variant text-sm line-clamp-2 leading-relaxed">In a secluded village where memories are currency, a young archivist discovers a secret that threatens the foundations of their society.</p>
+</div>
+<div class="mt-4 flex items-center gap-4">
+<button class="bg-primary text-on-primary-container px-6 py-2.5 rounded-full text-sm font-bold shadow-lg hover:bg-primary-container transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">bookmark_add</span>
+                            Add to Watchlist
+                        </button>
+<button class="text-primary-dim hover:text-primary transition-colors">
+<span class="material-symbols-outlined">info</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Result Item 2 -->
+<div class="flex flex-col md:flex-row gap-6 p-4 rounded-2xl bg-surface-container-low hover:bg-surface-container transition-all group">
+<div class="w-full md:w-32 aspect-[2/3] rounded-xl overflow-hidden shadow-xl flex-shrink-0">
+<img alt="" class="w-full h-full object-cover" data-alt="Minimalist architectural shot of a brutalist concrete building against a bright blue sky with sharp shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHp7OpJV5HcrOcAY9H-HCXlO6vWHT1J5EK-unR8rMRjsBilaKQW7lxPfuvCmMKryKnzdy7-NmaBC6080dzgEAUYxQ7LnL7pUNgdCspnZ_qMuSOv-rN73MtlzeQdIxoA_9xY_2AaQDx4ME_mmSjOjYtc1nfEX2P99VH5e-1pguCgKEQwy0egc-SpTbEGeLPmEtwFd-ZHhGV5llU_M0b0Q__ZeCKymCaX9iyg66rOtN5-n1shPOoU0Rfcz2krty6MLRCFHrw5GAsdSJZ"/>
+</div>
+<div class="flex flex-col flex-grow justify-between py-1">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-xl font-headline font-bold text-on-surface mb-1">Stark Horizons</h3>
+<span class="bg-surface-container-highest text-on-surface px-2 py-0.5 rounded text-[10px] font-black uppercase tracking-widest">8.5</span>
+</div>
+<p class="text-secondary text-sm font-medium mb-3">2024 • Documentary</p>
+<p class="text-on-surface-variant text-sm line-clamp-2 leading-relaxed">A visual odyssey exploring the relationship between human architecture and the unforgiving landscapes of the Arctic circle.</p>
+</div>
+<div class="mt-4 flex items-center gap-4">
+<button class="bg-primary text-on-primary-container px-6 py-2.5 rounded-full text-sm font-bold shadow-lg hover:bg-primary-container transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">bookmark_add</span>
+                            Add to Watchlist
+                        </button>
+<button class="text-primary-dim hover:text-primary transition-colors">
+<span class="material-symbols-outlined">info</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Curator's Note Asymmetric Component -->
+<div class="bg-surface-container-low p-8 rounded-3xl relative overflow-hidden border-l-4 border-tertiary">
+<div class="relative z-10">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-tertiary">star_rate</span>
+<span class="font-headline font-black text-xs uppercase tracking-[0.2em] text-tertiary">Curator's Note</span>
+</div>
+<p class="text-xl font-headline leading-tight italic text-on-surface mb-4">"If you enjoyed the pacing of 'Crimson Echoes', we highly recommend exploring the works of Elena Vargo in our 'Forgotten Fables' collection."</p>
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-secondary-container"></div>
+<span class="text-sm font-bold">Julianne Ross, Film Lead</span>
+</div>
+</div>
+</div>
+<!-- Result Item 3 -->
+<div class="flex flex-col md:flex-row gap-6 p-4 rounded-2xl bg-surface-container-low hover:bg-surface-container transition-all group">
+<div class="w-full md:w-32 aspect-[2/3] rounded-xl overflow-hidden shadow-xl flex-shrink-0">
+<img alt="" class="w-full h-full object-cover" data-alt="Close up of a vinyl record spinning on a turntable with warm golden bokeh background lights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRqNotSFNzLFDQBp6PDqeEAqurJ3JLPL4_Z9pXLigBHgr4D1dlp_3FPbDZ19h84eBlgAFXfqspmhLcPRt3jDmEPMPgYJLU0PwgZa3G4wglUOH_yG-LAuDOMII8lA4WzPRRLxpTDfuCS9zBL2H65vbj5dtH1dVc2m76FQx_rNZVCRLVmr5sAC0NQ219Ggkle6PPqkIlmn1BHSpR89F7tlx-Qwtfc4aY5Vu3mPmBHPanQfiXlcryou9RRderIrgjKf3Hf9PWg92kPXTV"/>
+</div>
+<div class="flex flex-col flex-grow justify-between py-1">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-xl font-headline font-bold text-on-surface mb-1">Vinyl &amp; Velvet</h3>
+<span class="bg-tertiary text-on-tertiary px-2 py-0.5 rounded text-[10px] font-black uppercase tracking-widest">AWARDS</span>
+</div>
+<p class="text-secondary text-sm font-medium mb-3">2022 • Romance, Music</p>
+<p class="text-on-surface-variant text-sm line-clamp-2 leading-relaxed">Two strangers find a connection through a shared love for rare soul records in the basement of a dying Tokyo jazz cafe.</p>
+</div>
+<div class="mt-4 flex items-center gap-4">
+<button class="bg-primary text-on-primary-container px-6 py-2.5 rounded-full text-sm font-bold shadow-lg hover:bg-primary-container transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">bookmark_add</span>
+                            Add to Watchlist
+                        </button>
+<button class="text-primary-dim hover:text-primary transition-colors">
+<span class="material-symbols-outlined">info</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full bg-[#240305]/60 backdrop-blur-md flex justify-around items-center px-4 pb-4 pt-2 z-50">
+<a class="flex flex-col items-center justify-center text-[#ffdedd]/50 hover:bg-[#ff8f73]/5 px-4 py-1 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Manrope'] text-[10px] font-medium tracking-wide uppercase">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#ff8f73] bg-[#ff8f73]/10 rounded-xl px-4 py-1 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined">search</span>
+<span class="font-['Manrope'] text-[10px] font-medium tracking-wide uppercase">Search</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#ffdedd]/50 hover:bg-[#ff8f73]/5 px-4 py-1 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined">auto_awesome_motion</span>
+<span class="font-['Manrope'] text-[10px] font-medium tracking-wide uppercase">Watchlist</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#ffdedd]/50 hover:bg-[#ff8f73]/5 px-4 py-1 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Manrope'] text-[10px] font-medium tracking-wide uppercase">Profile</span>
+</a>
+</nav>
+</body></html>
