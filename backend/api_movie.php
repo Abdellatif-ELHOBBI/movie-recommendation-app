@@ -61,15 +61,35 @@ if ($action == 'register') {
 } 
 // 4. LOGIQUE DE CONNEXION (LOGIN)
 else if ($action == 'login') {
-    $login_query = "SELECT id, password FROM users WHERE email = :email LIMIT 1";
+    $login_query = "SELECT id, password, username, icon FROM users WHERE email = :email LIMIT 1";
     $stmt = $conn->prepare($login_query);
     $stmt->execute([':email' => $email]);
     $user = $stmt->fetch(PDO::FETCH_ASSOC);
 
     if ($user && password_verify($pass, $user['password'])) {
-        echo json_encode(["status" => "success", "user_id" => $user['id'], "message" => "Connexion MySQL réussie !"]);
+        echo json_encode(["status" => "success", "user_id" => $user['id'], "username" => $user['username'], "icon" => $user['icon'], "message" => "Connexion MySQL réussie !"]);
     } else {
          echo json_encode(["status" => "error", "message" => "Mots de passes incorrects ou email introuvable."]);
+    }
+}
+// 5. UPDATE PROFIL
+else if ($action == 'update_profile') {
+    $user_id = isset($_POST['user_id']) ? $_POST['user_id'] : '';
+    $new_username = isset($_POST['username']) ? $_POST['username'] : '';
+    $new_icon = isset($_POST['icon']) ? $_POST['icon'] : '';
+
+    if(empty($user_id)) {
+        echo json_encode(["status" => "error", "message" => "ID utilisateur requis."]);
+        exit();
+    }
+
+    $update_query = "UPDATE users SET username = :username, icon = :icon WHERE id = :id";
+    $stmt = $conn->prepare($update_query);
+    
+    if($stmt->execute([':username' => $new_username, ':icon' => $new_icon, ':id' => $user_id])) {
+        echo json_encode(["status" => "success", "message" => "Profil mis à jour."]);
+    } else {
+        echo json_encode(["status" => "error", "message" => "Echec de mise à jour du profil."]);
     }
 }
 ?>

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'home_screen.dart';
 import 'search_screen.dart';
 import 'watchlist_screen.dart';
+import 'recommendation_screen.dart';
 import 'profile_screen.dart';
 
 class MainWrapper extends StatefulWidget {
@@ -17,6 +18,7 @@ class _MainWrapperState extends State<MainWrapper> {
     const HomeScreen(),
     const SearchScreen(),
     const WatchlistScreen(),
+    const RecommendationScreen(),
     const ProfileScreen(),
   ];
 
@@ -32,9 +34,11 @@ class _MainWrapperState extends State<MainWrapper> {
           BottomNavigationBarItem(icon: Icon(Icons.home), label: 'Accueil'),
           BottomNavigationBarItem(icon: Icon(Icons.search), label: 'Recherche'),
           BottomNavigationBarItem(icon: Icon(Icons.bookmark), label: 'Watchlist'),
+          BottomNavigationBarItem(icon: Icon(Icons.star), label: 'Pour vous'),
           BottomNavigationBarItem(icon: Icon(Icons.person), label: 'Profil'),
         ],
       ),
     );
   }
 }
+

@@ -9,7 +9,52 @@ import 'dart:async';
 class MockUser implements fa.User {
   @override final String uid;
   @override final String? email;
-  MockUser({required this.uid, this.email});
+  String? _displayName;
+  String? _photoURL;
+
+  MockUser({required this.uid, this.email, String? displayName, String? photoURL}) {
+    _displayName = displayName;
+    _photoURL = photoURL;
+  }
+
+  @override
+  String? get displayName => _displayName;
+
+  @override
+  String? get photoURL => _photoURL;
+
+  // L'URL d'accès à votre XAMPP
+  final String _baseUrl = kIsWeb ? 'http://127.0.0.1/api_movie.php' : 'http://10.0.2.2/api_movie.php';
+
+  Future<void> _updateProfileOnServer(String? newDisplayName, String? newPhotoURL) async {
+    try {
+      await http.post(
+        Uri.parse(_baseUrl),
+        headers: {'Content-Type': 'application/x-www-form-urlencoded'},
+        body: {
+          'action': 'update_profile',
+          'user_id': uid,
+          'username': newDisplayName ?? _displayName ?? '',
+          'icon': newPhotoURL ?? _photoURL ?? '',
+        },
+      );
+    } catch (e) {
+      debugPrint('Failed to update profile on server: $e');
+    }
+  }
+
+  @override
+  Future<void> updateDisplayName(String? displayName) async {
+    _displayName = displayName;
+    await _updateProfileOnServer(_displayName, _photoURL);
+  }
+
+  @override
+  Future<void> updatePhotoURL(String? photoURL) async {
+    _photoURL = photoURL;
+    await _updateProfileOnServer(_displayName, _photoURL);
+  }
+
   @override dynamic noSuchMethod(Invocation invocation) => super.noSuchMethod(invocation);
 }
 
@@ -66,7 +111,12 @@ class AuthRepositoryImpl implements AuthRepository {
   @override
   Future<fa.UserCredential> signInWithEmailPassword(String email, String password) async {
     final data = await _sendApiRequest('login', email, password);
-    final user = MockUser(uid: data['user_id'].toString(), email: email);
+    final user = MockUser(
+      uid: data['user_id'].toString(), 
+      email: email,
+      displayName: data['username'],
+      photoURL: data['icon'],
+    );
     _currentUser = user;
     _authStateController.add(user);
     return MockUserCredential(user);
