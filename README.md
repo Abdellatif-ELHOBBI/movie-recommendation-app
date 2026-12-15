@@ -1,76 +1,79 @@
-# CineGraph Discovery 🎬
+# 🎬 Movie Recommendation App
 
-Bienvenue dans le dépôt de **CineGraph Discovery** ! Cette application Flutter de recommandation de films utilise une architecture **Clean Architecture** (Domain, Data, Presentation) extrêmement solide, couplée à Riverpod pour la gestion d'état, et s'appuie sur une API locale PHP/MySQL pour l'authentification des utilisateurs.
+Application mobile **Flutter** de découverte et de recommandation de films. Elle s'appuie sur l'API **TMDb** et suit une **Clean Architecture** avec Riverpod.
 
-## 👥 Guide de démarrage pour les développeurs (Teammates)
-
-Voici toutes les instructions étape par étape pour cloner le projet, configurer l'environnement local (Base de données) et lancer l'application avec succès !
-
-### 1. Prérequis Systèmes
-Avant de commencer, assurez-vous d'avoir installé :
-- **Flutter SDK** : [Télécharger Flutter](https://docs.flutter.dev/get-started/install). Assurez-vous d'exécuter `flutter doctor` pour vérifier votre installation.
-- **XAMPP** (ou WAMP/MAMP) : Obligatoire pour faire tourner le backend PHP et la base de données MySQL en local. [Télécharger XAMPP](https://www.apachefriends.org/fr/index.html).
-- **Google Chrome** : Pour lancer l'application en mode Web.
-
-### 2. Cloner le Projet
-Ouvrez votre terminal et clonez le dépôt :
-```bash
-git clone https://github.com/Chafaan/movie-recommendation-app.git
-cd movie-recommendation-app
-```
-
-Ensuite, installez toutes les dépendances Flutter du projet :
-```bash
-flutter pub get
-```
-
-### 3. Configuration de la Base de Données (XAMPP)
-Notre authentification fonctionne de manière indépendante (sans Firebase). Les comptes utilisateurs sont stockés en local via MySQL.
-
-1. **Démarrer les serveurs :** Lancez l'application XAMPP Control Panel.
-2. Démarrez les modules **Apache** et **MySQL**.
-3. **Placer le backend PHP :** 
-   - Dans ce dépôt, vous trouverez un fichier nommé `backend/api_movie.php`.
-   - Copiez ce fichier `api_movie.php` et collez-le dans le dossier physique suivant de votre ordinateur : `C:\xampp\htdocs\` (ou l'équivalent selon votre OS).
-4. **Créer la Base de Données :**
-   - Ouvrez votre navigateur et allez sur `http://localhost/phpmyadmin/`.
-   - Cliquez sur **Nouvelle base de données** et nommez-la exactement `movie_app_db`.
-   - Cliquez sur l'onglet **SQL** et exécutez le script de création suivant pour générer la table des utilisateurs :
-   ```sql
-   CREATE TABLE `users` (
-     `id` int(11) NOT NULL AUTO_INCREMENT,
-     `email` varchar(100) NOT NULL,
-     `password` varchar(255) NOT NULL,
-     `created_at` timestamp NOT NULL DEFAULT current_timestamp(),
-     PRIMARY KEY (`id`),
-     UNIQUE KEY `email` (`email`)
-   ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
-   ```
-
-### 4. Configuration de l'API TMDb
-L'application communique également avec l'API TMDB officielle pour afficher les films.
-- Ouvrez le fichier `lib/core/config/api_constants.dart`.
-- Vérifiez que la constante `tmdbApiKey` contient bien la clé API valide. S'il y a un vide ou si une API d'équipe a été provisionnée, remplacez-la.
-- *Bonus* : Remarquez que l'adresse locale du serveur pour PHP est inscrite là : `const String localApiUrl = 'http://127.0.0.1/api_movie.php';` (Assurez-vous de modifier ça selon le PC de vos coéquipiers si besoin ou si vous migrez sur réseau local !).
-
-### 5. Compiler et Lancer l'Application ! 🚀
-Tout est prêt ! Dans votre terminal (tout en étant toujours dans le dossier `movie-recommendation-app`), exécutez :
-
-```bash
-flutter run -d chrome
-```
-
-Le navigateur va s'ouvrir.
-- Cliquez sur **Créer un compte** (S'inscrire).
-- Créez un compte de test, et vous atterrirez dans l'application !
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Riverpod](https://img.shields.io/badge/Riverpod-00B4AB?style=flat-square)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![TMDb](https://img.shields.io/badge/TMDb%20API-01B4E4?style=flat-square&logo=themoviedatabase&logoColor=white)
 
 ---
 
-## 🛠️ Architecture du Projet
-Pour votre développement futur, respectez l'architecture stricte en couches (`lib/`) :
-- `/core` : Constantes, Thèmes, Utils (indépendants des features).
-- `/data` : Sources de données (PHP Api, TMDB) et les Modèles (Models).
-- `/domain` : Entités pures et Interfaces (Contrats Repositories).
-- `/presentation` : UI (Screens, Widgets) et Logique d'état (Providers Riverpod).
+## 📱 Aperçu
 
-*Bon dev avec CineGraph ! 🍿*
+| Accueil | Détails du film | Recherche | Profil |
+|---|---|---|---|
+| <img src="home_screen.png" width="200"/> | <img src="movie_details_screen.png" width="200"/> | <img src="search_screen.png" width="200"/> | <img src="user_profile_screen.png" width="200"/> |
+
+---
+
+## ✨ Fonctionnalités
+
+- 🏠 **Accueil** : films populaires, films et séries tendances, chargés depuis TMDb.
+- 🔍 **Recherche** de films par titre ou par genre.
+- 🎞️ **Fiche détaillée** d'un film, avec bande-annonce YouTube intégrée et avis des spectateurs.
+- 🎯 **Recommandations** de films similaires.
+- 📌 **Watchlist** : liste de films à voir.
+- 🔐 **Authentification** : inscription et connexion (Firebase Auth, Google Sign-In, API PHP / MySQL).
+- 👤 **Profil** utilisateur et **thème clair / sombre**.
+- ⚡ **Expérience fluide** : images mises en cache et chargement en shimmer.
+
+---
+
+## 🏗️ Architecture
+
+Le projet suit une **Clean Architecture** en trois couches :
+
+```
+lib/
+├── core/config/          # Constantes (URL TMDb, clé fournie au lancement)
+├── data/
+│   ├── datasources/      # TMDb (distant) + stockage local
+│   ├── models/           # Modèles JSON
+│   └── repositories/     # Implémentations des dépôts
+├── domain/
+│   ├── entities/         # Movie, MovieDetails
+│   └── repositories/     # Contrats (interfaces)
+└── presentation/
+    ├── providers/        # State management Riverpod
+    ├── screens/          # Écrans (auth, accueil, recherche, détails, watchlist…)
+    └── widgets/          # Composants réutilisables
+backend/                  # API PHP (inscription / connexion, MySQL)
+```
+
+---
+
+## 🚀 Lancer le projet
+
+**Prérequis :** Flutter SDK, une clé API [TMDb](https://www.themoviedb.org/settings/api) et, pour le backend, PHP + MySQL (par exemple XAMPP).
+
+```bash
+git clone https://github.com/Abdellatif-ELHOBBI/movie-recommendation-app.git
+cd movie-recommendation-app
+flutter pub get
+
+# La clé TMDb n'est pas stockée dans le code : on la passe au lancement
+flutter run --dart-define=TMDB_API_KEY=votre_cle_tmdb
+```
+
+**Backend (optionnel) :** créez la base `movie_app_db` dans MySQL, puis servez le dossier `backend/` avec Apache/XAMPP.
+
+---
+
+## 👤 Auteur
+
+**Abdellatif EL HOBBI**, élève ingénieur MGSI à l'ENSIASD
+[LinkedIn](https://linkedin.com/in/abdellatif-el-hobbi) · [GitHub](https://github.com/Abdellatif-ELHOBBI)
